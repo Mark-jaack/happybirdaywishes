@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Wishes for Mother</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #ff5c8a;
+      --secondary: #fff0f5;
+      --dark: #222;
+      --text: #555;
+      --light: #ffffff;
+      --gradient: linear-gradient(135deg, #ff5c8a 0%, #ff9472 100%);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --radius: 20px;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      color: var(--dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background: var(--gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      top: -150px;
+      right: -100px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+      bottom: -100px;
+      left: -50px;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      padding: 10px 18px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(10px);
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-size: clamp(2.7rem, 5vw, 5rem);
+      line-height: 1.1;
+      margin-bottom: 24px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    .scroll-btn {
+      margin-top: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px;
+      background: white;
+      color: var(--primary);
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+      box-shadow: var(--shadow);
+    }
+
+    .scroll-btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    .intro h2 {
+      font-size: 2.5rem;
+      margin-bottom: 18px;
+      color: var(--dark);
+    }
+
+    .intro p {
+      max-width: 850px;
+      margin: auto;
+      color: var(--text);
+      font-size: 1.05rem;
+    }
+
+    .section {
+      margin-bottom: 70px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 60%;
+      height: 4px;
+      background: var(--gradient);
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      border-radius: 999px;
+    }
+
+    .section-desc {
+      color: var(--text);
+      margin-bottom: 30px;
+      max-width: 800px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--light);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: 0.35s ease;
+      border: 1px solid rgba(0,0,0,0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: rgba(255, 92, 138, 0.06);
+      border-radius: 50%;
+      top: -40px;
+      right: -40px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .quote {
+      font-size: 1rem;
+      color: var(--dark);
+      position: relative;
+      z-index: 1;
+    }
+
+    .highlight-box {
+      background: var(--gradient);
+      color: white;
+      border-radius: var(--radius);
+      padding: 50px;
+      margin-top: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-box h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .highlight-box p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    footer {
+      background: #111;
+      color: rgba(255,255,255,0.8);
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 80px;
+    }
+
+    footer p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        min-height: 80vh;
+      }
+
+      .highlight-box {
+        padding: 30px;
+      }
+
+      .section-title {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="badge">💖 Heartfelt Birthday Messages for Moms</div>
+      <h1>Happy Birthday Wishes for Mother</h1>
+      <p>
+        Beautiful, emotional, funny, and <a href="https://happybirthdaywishes.my/happy-birthday-wishes-for-mother/">happy birthday wishes for mother</a> that celebrate the woman who made everything possible.
+      </p>
+      <a href="#wishes" class="scroll-btn">Explore Wishes ↓</a>
+    </div>
+  </section>
+
+  <main class="container" id="wishes">
+
+    <section class="intro">
+      <h2>Why Your Mom’s Birthday Message Matters</h2>
+      <p>
+        A mother’s birthday isn’t just another celebration. It’s a chance to express gratitude, love, and appreciation for someone who has spent a lifetime caring for others. The right words can make her feel truly seen and deeply loved.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Heartfelt Birthday Wishes</h2>
+      <p class="section-desc">
+        Deep and meaningful birthday messages for the woman who has always been your safe place.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎂 You've given me more than you'll ever know. On your birthday, I hope the world gives a little of that love back to you. Happy Birthday, Mom!</p></div>
+        <div class="card"><p class="quote">🎉 Every soft place I've ever landed in life was built by you. Thank you for being my constant.</p></div>
+        <div class="card"><p class="quote">🎈 Some people search a lifetime for a hero. I was lucky enough to be raised by mine.</p></div>
+        <div class="card"><p class="quote">🥳 No birthday card will ever be wide enough to hold everything you mean to me.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Short Birthday Wishes</h2>
+      <p class="section-desc">
+        Sweet and <a href="https://happybirthdaywishes.my/">simple birthday messages</a> perfect for cards, captions, and texts.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎂 Happy Birthday, Mom. You are my favorite home.</p></div>
+        <div class="card"><p class="quote">🎉 Wishing the woman who gave me everything the most wonderful birthday.</p></div>
+        <div class="card"><p class="quote">🎈 You're not just my mom — you're the warmest person I know.</p></div>
+        <div class="card"><p class="quote">🥳 Mom, you deserve a day as beautiful as every day you've given me.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Emotional Wishes</h2>
+      <p class="section-desc">
+        Honest words filled with gratitude, love, and emotion.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎂 I remember thinking you were the strongest person in the world. I still do.</p></div>
+        <div class="card"><p class="quote">🎉 You've held this family together through storms I didn't even know existed.</p></div>
+        <div class="card"><p class="quote">🎈 You never let me feel alone, even when I was miles away.</p></div>
+        <div class="card"><p class="quote">🥳 The moments you think no one noticed? I noticed all of them.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Funny Birthday Wishes</h2>
+      <p class="section-desc">
+        Because moms deserve laughter just as much as love.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎈 Happy Birthday, Mom! You're officially older, but definitely wiser.</p></div>
+        <div class="card"><p class="quote">🥳 Surviving my teenage years deserves an award. Happy Birthday!</p></div>
+        <div class="card"><p class="quote">🎂 I learned overthinking and stubbornness from the best — you!</p></div>
+        <div class="card"><p class="quote">🎉 Mom, today nobody is allowed to ask you where anything is.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="highlight-box">
+        <h3>Long Birthday Message for Mom 💖</h3>
+        <p>
+          “Mom, I've been thinking about what to write in this card for days, and I keep coming back to the same truth — there's no sentence long enough, no word beautiful enough to say what you mean to me. You've been my safe place, my loudest cheerleader, and my most honest mirror. You've loved me on the days I was easy to love and on the days I really wasn't. I don't know how to thank you for that, so I'll just say this: I see you. I appreciate you. And I am so incredibly grateful you were born. Happy Birthday, Mom.”
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Instagram Captions</h2>
+      <p class="section-desc">
+        Stylish and modern captions perfect for celebrating your mom online.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎂 The original ride-or-die. Happy Birthday, Mom.</p></div>
+        <div class="card"><p class="quote">🎉 If love had a face, it would look exactly like hers.</p></div>
+        <div class="card"><p class="quote">🎈 Celebrating the woman who's been my biggest fan since day one.</p></div>
+        <div class="card"><p class="quote">🥳 Behind every good thing in my life is a woman who believed in me first.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Midnight Birthday Wishes</h2>
+      <p class="section-desc">
+        Be the first to make her smile when the clock strikes twelve.
+      </p>
+
+      <div class="grid">
+        <div class="card"><p class="quote">🎂 The clock just hit midnight and the first thing on my mind is you.</p></div>
+        <div class="card"><p class="quote">🎉 I couldn't wait a single minute to tell you how much I love you.</p></div>
+        <div class="card"><p class="quote">🎈 You've always stayed up for me — now I'm up for you.</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Made with love for every mother who has spent a lifetime making the world softer, warmer, and brighter. 💕
+    </p>
+  </footer>
+
+</body>
+</html>
+
